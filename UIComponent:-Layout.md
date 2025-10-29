@@ -1,1 +1,1 @@
-Takes on UIComponent and allows a border around the component.
+Takes on UIComponent and allows a border around the component. Always places its component in the middle.
