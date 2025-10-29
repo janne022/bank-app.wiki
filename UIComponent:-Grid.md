@@ -1,0 +1,1 @@
+A component that creates a grid based on its parent element and how many rows and columns are chosen inside the constructor.
