@@ -9,3 +9,6 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 
 ## User Interface
 [[UIComponent]]
+
+## Manager classes
+[[User Manager]]
