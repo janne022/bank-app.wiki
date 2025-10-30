@@ -12,3 +12,8 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 
 ## Manager classes
 [[User Manager]]
+
+## User classes
+[[User]]
+[[Admin]]
+[[Client]]
