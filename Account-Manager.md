@@ -11,3 +11,29 @@ Holds all methods necessary to work with the Account class.
 ### CreateAccount 
 **Parameters:** `Guid` (accountId), `Currency`, `balance` (decimal), `AccountType` <br>
 Creates a new instance of the Account.cs class, and stores it inside temporary `newAccount` object variable. Enters a switch case depending on AccountType in input paremeter. This either creates a CheckingAccount, SavingsAccount or LoanAccount. The method adds `newAccount` to the Dictionary<> `_accounts`. 
+
+### AddAccount
+
+TEXT HERE
+
+### RemoveAccount
+**Parameters:** Guid (accountId) <br>
+Removes `Account` connected to chosen accountId from `_accounts` Dictionary. 
+
+### GetAllAccounts
+**Parameters:** Guid (UserId) <br>
+Returns all accounts from `_accounts`, that are connected/owned by the input `User` (UserId).
+
+### GetAccountsCount
+Returns the amount of accounts in `_accounts` Dictionary.
+
+### PrintAllAccountTransactions
+**Parameters:** Guid (accountId) <br>
+Returns a `List<>` of all Transactions made by specified account. 
+
+### GetAccountById
+**Parameters:** Guid (accountId) <br>
+Tries to find Account connected to the input `Guid` in `_accounts` Dictionary. Returns the Account if found, otherwise throws exception. 
+
+### Deposit
+**Parameters
