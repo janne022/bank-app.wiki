@@ -3,6 +3,7 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 
 ## Account
 [[Account]]
+[[Loan Account]]
 
 ## Transaction
 [[Transaction]] <br>
