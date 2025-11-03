@@ -7,9 +7,10 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 [[Saving Account]]<br>
 [[Loan Account]]<br>
 
-## Transaction
+## Transactions
 [[Transaction]] <br>
 [[Transaction Manager]]
+[[Currency Exchange]]
 
 ## User Interface
 [[UIComponent]]
