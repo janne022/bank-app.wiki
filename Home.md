@@ -10,7 +10,8 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 
 ## Transactions
 [[Transaction]] <br>
-[[Currency Exchange]]
+[[Currency Exchange]] <br>
+[[Loan]]
 
 ## Manager classes
 [[User Manager]] <br>
