@@ -2,8 +2,10 @@
 Welcome to the bank app wiki, please check out the sections below to learn more about the application!
 
 ## Account
-[[Account]]
-[[Loan Account]]
+[[Account]]<br>
+[[Checking Account]]<br>
+[[Saving Account]]<br>
+[[Loan Account]]<br>
 
 ## Transaction
 [[Transaction]] <br>
