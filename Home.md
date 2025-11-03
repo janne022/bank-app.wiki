@@ -18,6 +18,7 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 [[User Manager]] <br>
 [[Transaction Manager]] <br>
 [[Account Manager]]
+[[Loan Manager]]
 
 ## User classes
 [[User]] <br>
