@@ -6,6 +6,7 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 [[Checking Account]]<br>
 [[Saving Account]]<br>
 [[Loan Account]]<br>
+[[Account Defaults]]
 
 ## Transactions
 [[Transaction]] <br>
@@ -21,6 +22,11 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 [[User]] <br>
 [[Admin]] <br>
 [[Client]]
+
+## Utility Classes
+[[Enum]]
+[[Password Hasher]]
+[[User Input]]
 
 ## User Interface
 [[UIComponent]]
