@@ -15,7 +15,9 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 [[UIComponent]]
 
 ## Pages
-[[Login]]
+[[Login]] <br>
+[[Admin Dashboard]] <br>
+[[ClientDashboard]] 
 
 
 ## Manager classes
