@@ -5,7 +5,7 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 [[Account Logic]]
 
 ## Transaction
-[[Transaction]]
+[[Transaction]] <br>
 [[Transaction Manager]]
 
 ## User Interface
