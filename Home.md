@@ -11,15 +11,6 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 [[Transaction]] <br>
 [[Currency Exchange]]
 
-## User Interface
-[[UIComponent]]
-
-## Pages
-[[Login]] <br>
-[[Admin Dashboard]] <br>
-[[ClientDashboard]] 
-
-
 ## Manager classes
 [[User Manager]] <br>
 [[Transaction Manager]] <br>
@@ -30,3 +21,12 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 [[User]] <br>
 [[Admin]] <br>
 [[Client]]
+
+## User Interface
+[[UIComponent]]
+
+## Pages
+[[Login]] <br>
+[[Admin Dashboard]] <br>
+[[ClientDashboard]] 
+
