@@ -2,7 +2,7 @@
 Welcome to the bank app wiki, please check out the sections below to learn more about the application!
 
 ## Account
-[[Account Logic]]
+[[Account]]
 
 ## Transaction
 [[Transaction]] <br>
