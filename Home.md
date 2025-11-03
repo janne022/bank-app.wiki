@@ -9,14 +9,15 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 
 ## Transactions
 [[Transaction]] <br>
-[[Transaction Manager]] <br>
 [[Currency Exchange]]
 
 ## User Interface
 [[UIComponent]]
 
 ## Manager classes
-[[User Manager]]
+[[User Manager]] <br>
+[[Transaction Manager]] <br>
+[[Account Manager]]
 
 ## User classes
 [[User]] <br>
