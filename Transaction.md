@@ -4,7 +4,7 @@ The transaction class stores all necessary data that defines that single transac
 
 ## Design
 
-### Transaction constructor
+### Constructor
 
 The constructor for a transaction object only requires sender id, receiver id and the transfer amount. All other data will automatically generate. 
 
