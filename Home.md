@@ -24,8 +24,8 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 [[Client]]
 
 ## Utility Classes
-[[Enum]]
-[[Password Hasher]]
+[[Enum]] <br>
+[[Password Hasher]] <br>
 [[User Input]]
 
 ## User Interface
