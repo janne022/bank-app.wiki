@@ -1,7 +1,7 @@
 # Bank Wiki
 Welcome to the bank app wiki, please check out the sections below to learn more about the application!
 
-## Account
+## Accounts
 [[Account]]<br>
 [[Checking Account]]<br>
 [[Saving Account]]<br>
@@ -9,7 +9,7 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 
 ## Transactions
 [[Transaction]] <br>
-[[Transaction Manager]]
+[[Transaction Manager]] <br>
 [[Currency Exchange]]
 
 ## User Interface
