@@ -16,8 +16,7 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 [[User Manager]] <br>
 [[Transaction Manager]] <br>
 [[Account Manager]] <br>
-[[Loan Manager]] <br>
-[[Page Manager]]
+[[Loan Manager]] 
 
 ## User classes
 [[User]] <br>
@@ -31,7 +30,8 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 
 ## User Interface
 [[UIComponent]] <br>
-[[Page]]
+[[Page]] <br>
+[[Page Manager]]
 
 ## Pages
 [[Login]] <br>
