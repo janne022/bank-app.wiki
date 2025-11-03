@@ -1,5 +1,5 @@
 # User.cs
-Abtract parent class of Client.cs and Admin.cs.
+Abstract parent class of Client.cs and Admin.cs.
 ## Design
 ### Properties
 #### UserId
