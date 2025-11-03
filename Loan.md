@@ -17,8 +17,10 @@ Includes properties and constructor to create a new loan, as well as methods to 
 Creates a Loan object using `Guid` userId, `decimal` principal, `decimal` annualRate and `DateTime` startdate. Other properties data will be automatically set. 
 
 ### CalculateInterest
-
+Calculates how much interest has accumulated over a given number of days. 
 
 ### ApplyInterest
+Updates the loan by calculating and adding any interest that has accumulated since the last time interest was applied. Resets `LastAccrualDate` to current date. 
 
 ### ApplyPayment
+Takes in an amount in decimal as parameter, and uses this amount to pay off the loan. First pays of interest before paying the principal. 
