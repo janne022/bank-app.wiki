@@ -10,7 +10,7 @@ The AccountDefaults class centralizes system-wide default settings for:
 ## Constants 
 ### Checking Accounts
 * CheckingMonthlyFee (decimal) 
--Default monthly maintenance fee.
+- Default monthly maintenance fee.
 * CheckingOverdraftLimit (decimal)
 - Default overdraft limit.
 
