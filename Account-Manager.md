@@ -13,8 +13,7 @@ Holds all methods necessary to work with the Account class.
 Creates a new instance of the Account.cs class, and stores it inside temporary `newAccount` object variable. Enters a switch case depending on AccountType in input paremeter. This either creates a CheckingAccount, SavingsAccount or LoanAccount. The method adds `newAccount` to the Dictionary<> `_accounts`. 
 
 ### AddAccount
-
-TEXT HERE
+**Parametrs:** `Account ` (accountTo add) will attempt to add a new account to the user's list of accounts.
 
 ### RemoveAccount
 **Parameters:** Guid (accountId) <br>
