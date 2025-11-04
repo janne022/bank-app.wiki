@@ -10,20 +10,20 @@ The AccountDefaults class centralizes system-wide default settings for:
 ## Constants 
 ### Checking Accounts
 * CheckingMonthlyFee (decimal) 
-- Default monthly maintenance fee.
+Default monthly maintenance fee.
 * CheckingOverdraftLimit (decimal)
-- Default overdraft limit.
+Default overdraft limit.
 
 ## Savings Accounts 
 * SavingsInterestRate (decimal)
-- Default annual interest rate in %.
+Default annual interest rate in %.
 * SavingsMinimumBalance (decimal)
-- Minimum balance required to avoid penalties.
+Minimum balance required to avoid penalties.
 * SavingsAllowWithdrawals (bool)
-- Indicates if withdrawals are allowed by default.
+Indicates if withdrawals are allowed by default.
 
 ## Loan Account 
 * LoanInterestRate(decimal)
-- Default annual interest rate for loans.
+Default annual interest rate for loans.
 * LoanCreditLimit (decimal)
-- Maximum default credit limit.
+Maximum default credit limit.
