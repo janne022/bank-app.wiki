@@ -1,0 +1,1 @@
+One dimensional layout helper. Takes multiple UIComponent and lays them out in either a column or row. Allows navigation between multiple interactable components.

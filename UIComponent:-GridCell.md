@@ -1,1 +1,0 @@
-Gridcell represents a a cell within a grid.
