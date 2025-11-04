@@ -1,0 +1,1 @@
+Represents a navbar(navigation bar) that let's you navigate horizontally between [[UIComponent: NavbarItem]] and click Enter to navigate to that page.
