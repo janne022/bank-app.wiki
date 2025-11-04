@@ -32,8 +32,8 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 ## User Interface
 [[UIComponent]] <br>
 [[Page]] <br>
-[[Page Manager]] In progress //Theo
-[[Inbokables]]
+[[Page Manager]] In progress //Theo <br>
+[[Inbokables]] <br>
 [[Color Manager]]
 
 ## Pages
