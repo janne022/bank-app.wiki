@@ -35,12 +35,12 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 [[Page Manager]]
 
 ## Pages
-[[Login]] <br> <br>
+[[Login]] <br>
 
 [[Admin Dashboard]] <br>
 [[Create User]] <br>
 [[Check Transactions]] <br>
-[[Update Rates]] <br><br>
+[[Update Rates]] <br>
 
 [[Client Dashboard]] <br>
 [[Account]] <br>
