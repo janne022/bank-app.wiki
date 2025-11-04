@@ -1,1 +1,1 @@
-A form that the user can go up and down in a list of options using arrow keys. They can also select an option using Enter.
+A form that the user can go up and down in a list of options using arrow keys. They can also select an option using Enter. Every item inside form contains a [[UIComponent: Form]]
