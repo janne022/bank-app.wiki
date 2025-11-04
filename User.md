@@ -4,7 +4,7 @@ Abstract parent class of Client.cs and Admin.cs.
 ## Design
 
 ### Fields
-####_phoneReg
+#### _phoneReg
 - Regex for validation of phone numbers.
 - The regular expression makes sure that the inputted number fills the most normal conventions regarding length, country codes, digit groupings most of the world.
 
