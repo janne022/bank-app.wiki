@@ -3,6 +3,15 @@ Abstract parent class of Client.cs and Admin.cs.
 
 ## Design
 
+### Fields
+####_phoneReg
+- Regex for validation of phone numbers.
+- The regular expression makes sure that the inputted number fills the most normal conventions regarding length, country codes, digit groupings most of the world.
+
+#### _emailReg
+- Regex for validation of emails.
+- Makes sure email follows the normal conventions of email formats. You have to have an @ and some form of ending i.e. .com, .se...
+
 ### Properties
 
 #### UserId
@@ -35,6 +44,7 @@ Abstract parent class of Client.cs and Admin.cs.
 
 ### Private Setters
 - Contains separate private setters for all properties.
+- Also includes ValidPhoneNumber() and ValidEmail() which checks the inputted value against regexes. returns bool into setters for email and phone number.
 
 ### Public Methods
 #### UpdateUserId()
