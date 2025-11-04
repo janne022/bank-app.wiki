@@ -41,8 +41,6 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 [[Check Transactions page]] <br>
 [[Update Rates page]] <br>
 [[Client Dashboard]] <br>
-[[Account page]] <br>
-[[Transaction page]] <br>
 [[Transfer page]] <br>
 [[Loan page]] <br>
 
