@@ -15,8 +15,8 @@ Includes a form that asks for the following information about the user: <br>
 * E-mail
 * Phone number
 
-Adds a button, that runs the CreateUserHandler method when pressed.
+Adds a `button`, that runs the `CreateUserHandler` method when pressed.
 
 ### CreateUserHandler
 
-Takes all information from the form in LoadPage and calls the CreateUser method from UserManager, to create a new User object and saves it into the Users list. When done switches back to Admin Dashboard. 
+Takes all information from the form in `LoadPage` and calls the `CreateUser` method from `UserManager.cs`, to create a new `User` object and saves it into the Users `List<>`. When done switches back to Admin Dashboard. 
