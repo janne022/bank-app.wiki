@@ -2,15 +2,15 @@
 A class describing a component which goes into the user interface.
 
 See:
+* [[UIComponent: AsciiArt]]
 * [[UIComponent: Button]]
-* [[UIComponent: InputField]]
-* [[UIComponent: Text]]
-* [[UIComponent: Grid]]
+* [[UIComponent: Feed]]
 * [[UIComponent: Flexbox]]
-* [[UIComponent: Panel]]
 * [[UIComponent: Form]]
 * [[UIComponent: FormItem]]
-* [[UIComponent: AsciiArt]]
-* [[UIComponent: Feed]]
+* [[UIComponent: Grid]]
+* [[UIComponent: InputField]]
 * [[UIComponent: Navbar]]
 * [[UIComponent: NavbarItem]]
+* [[UIComponent: Panel]]
+* [[UIComponent: Text]]
