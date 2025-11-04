@@ -7,7 +7,7 @@ Class holding logic for the user classes Client.cs, Admin.cs and their objects.
 #### A List named Users
 - Meant to hold every created user object in the application.
 
-### A list named UserIds
+#### A list named UserIds
 - A list to store user IDs, to be used for uniqueness validation with logic in methods.
 
 ### Methods
