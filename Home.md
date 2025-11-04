@@ -34,7 +34,7 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 [[Page]] <br>
 [[Page Manager]] In progress //Theo <br>
 [[Inbokables]] <br>
-[[Color Manager]]
+[[Colour Manager]]
 
 ## Pages
 [[Login page]] <br>
