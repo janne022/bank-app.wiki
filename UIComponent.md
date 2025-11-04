@@ -6,6 +6,6 @@ See:
 * [[UIComponent: InputField]]
 * [[UIComponent: Text]]
 * [[UIComponent: Grid]]
-* [[UIComponent: GridCell]]
+* [[UIComponent: Flexbox]]
 * [[UIComponent: Layout]]
 * [[UIComponent: Menu]]
