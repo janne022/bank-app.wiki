@@ -14,13 +14,19 @@ TEXT
 * **PageType _currentPageType:** The type of the current page being displayed
 
 ### SwitchPage
+Changes the current page to the specified page type in the parameters, and stops the old page from running. 
 
 ### GetCurrentPageType
+Returns the type of page being displayed 
 
 ### SwitchUser
+Sets the current logged in user
 
 ### GetCurrentUser
+Returns the currently logged-in user.
 
 ### Stop
+Terminates the applications main loop
 
 ### Start
+Starts the application by loading the initial page and continuously checking for page changes until app i Stopped. 
