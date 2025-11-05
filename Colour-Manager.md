@@ -23,7 +23,8 @@ Returns the ANSI escape code string for a given background color.
 Prints the specified text in the chosen foreground and background colors, then resets colors afterward.
 
 
-##Related Enums
+## Related Enums
 
 *ColourFG — defines all supported foreground ANSI colors.
+
 *ColourBG — defines all supported background ANSI colors.
