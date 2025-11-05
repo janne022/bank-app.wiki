@@ -32,7 +32,7 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 ## User Interface
 [[UIComponent]] <br>
 [[Page]] <br>
-[[Page Manager]] In progress //Theo <br>
+[[Page Manager]] <br>
 [[Inbokables]] <br>
 [[Colour Manager]]
 
