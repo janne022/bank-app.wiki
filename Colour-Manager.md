@@ -7,24 +7,24 @@ ColourManager centralizes all color handling for console output using ANSI escap
 It supports both foreground (ColourFG) and background (ColourBG) color enumerations.
 ## Methods
 
-*Set(ColourFG choice)
+* Set(ColourFG choice)
 Sets the console’s foreground color directly.
 
-*Set(ColourBG choice)
+* Set(ColourBG choice)
 Sets the console’s background color directly.
 
-*Return(ColourFG choice)
+* Return(ColourFG choice)
 Returns the ANSI escape code string for a given foreground color.
 
-*Return(ColourBG choice)
+* Return(ColourBG choice)
 Returns the ANSI escape code string for a given background color.
 
-*Write(string text, ColourFG foreground = ColourFG.None, ColourBG background = ColourBG.None)
+* Write(string text, ColourFG foreground = ColourFG.None, ColourBG background = ColourBG.None)
 Prints the specified text in the chosen foreground and background colors, then resets colors afterward.
 
 
 ## Related Enums
 
-*ColourFG — defines all supported foreground ANSI colors.
+* ColourFG — defines all supported foreground ANSI colors.
 
-*ColourBG — defines all supported background ANSI colors.
+* ColourBG — defines all supported background ANSI colors.
