@@ -36,14 +36,21 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 [[Colour Manager]]
 
 ## Pages
-[[Login page]] <br>
-[[Admin Dashboard]] <br>
-[[Create User page]] <br>
-[[Check Transactions page]] <br>
-[[Update Rates page]] <br>
-[[Client Dashboard]] <br>
-[[Transfer page]] <br>
-[[Loan page]] <br>
+[[Login Page]]
+[[Logout Page]]
+[[Admin Dashboard]]
+[[Client Dashboard]]
+[[Create Accound Page]]
+[[Checking Account Confirmation Page]]
+[[Savings Account Confirmation Page]]
+[[Loan Page]]
+[[Loan Confirmation Page]]
+[[Create User Page]]
+[[Transaction Page]]
+[[Transaction Log Page]]
+[[Update Rate Page]]
+[[Two Factor Page]]
+
 
 
 
