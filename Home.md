@@ -26,7 +26,8 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 
 ## Utility Classes
 [[Enum]] <br>
-[[Password Hasher]] 
+[[Password Hasher]] <br>
+[[Seed Data]]
 
 ## User Interface
 [[UIComponent]] <br>
