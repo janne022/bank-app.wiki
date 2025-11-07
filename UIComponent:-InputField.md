@@ -13,3 +13,5 @@ Upon displaying the InputField onto the screen, the field prints its Descriptor,
 Using a looped `Console.ReadKey` statement, the inputs of users are interpreted and handled. Enter finalises input, Escape empties the contents of the textbox while returning control to the user, Backspace allows for deletion of the user's previous inputs (graphically and functionally).
 
 Pressing any other key will send the inputted character through a regular expression character whitelist which only allows certain characters to be inputted into the textbox. The whitelist contains characters which can be written using a single keypress on Nordic-QWERTY.
+
+Allows user to input text longer than the width of the box, scrolling the user's input properly.
