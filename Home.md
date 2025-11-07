@@ -38,6 +38,7 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 
 ## Pages
 [[Login Page]] <br>
+[[Two Factor Page]]
 
 ## Admin
 [[Admin Dashboard]] <br>
@@ -46,13 +47,14 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 [[Update Rate Page]] <br>
 ## Client
 [[Client Dashboard]] <br>
+[[Transfer]] <br>
+[[Transaction Page]] <br>
 [[Create Account Page]] <br>
 [[Checking Account Confirmation Page]] <br>
 [[Savings Account Confirmation Page]] <br>
 [[Loan Page]] <br>
 [[Loan Confirmation Page]] <br>
-[[Transaction Page]] <br>
-[[Two Factor Page]]
+[[Change Info]] <br>
 
 
 
