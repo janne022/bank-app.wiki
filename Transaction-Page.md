@@ -15,4 +15,4 @@ If there are no transactions, the [[Feed|UIComponent: Feed]] component is not lo
 
 <img width="1071" height="546" alt="image" src="https://github.com/user-attachments/assets/4965cd14-d350-4c08-b869-67b6539b9ac0" />
 
-Its admin equivalent is the [[Transaction Log Page|Transaction Log Page]].
+Its [[admin|Admin Dashboard]] equivalent is the [[Transaction Log Page|Transaction Log Page]].
