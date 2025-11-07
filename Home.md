@@ -30,7 +30,7 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 [[Seed Data]]
 
 ## User Interface
-[[UIComponent]] <br>
+[[UIComponents|UIComponent]] <br>
 [[Page]] <br>
 [[Page Manager]] <br>
 [[Inbokables]] <br>
