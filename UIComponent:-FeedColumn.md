@@ -1,5 +1,5 @@
 # FeedColumn
-The FeedColumn class is a [[UIComponent]] which displays a one-dimensional field of data. The FeedColumn is to be stored and handled within a [Feed](UIComponent: Feed).
+The FeedColumn class is a [[UIComponent]] which displays a one-dimensional field of data. The FeedColumn is to be stored and handled within a [[Feed|UIComponent: Feed]].
 
 ## Design
 
