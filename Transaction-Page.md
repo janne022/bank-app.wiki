@@ -1,6 +1,6 @@
 # TransactionPage.cs
 
-Contains a [[Feed|UIComponent: Feed]] which displays all the transactions relevant to the currently logged in client.
+This [[page]] contains a [[Feed|UIComponent: Feed]] which displays all the transactions relevant to the currently logged in client.
 
 ## Design
 
