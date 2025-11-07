@@ -31,10 +31,12 @@ Subclass of Account.cs that represents a savings account.
 * Allows withdrawals only if AllowWithdrawals == true and resulting balance stays ≥ MinimumBalance.
 
 ### **CalculateInterest (int days)**
+### Logic:
 * Computes simple interest for days on the current balance using rate/100 * days/365.
 * Returns 0 if Balance <= 0 or InterestRate <= 0.
 
 ### **ApplyInterest (int days)**
+### Logic:
 * If days <= 0, does nothing.
 * Calculates interest, rounds to 2 decimals (away from zero), books it as a Deposit transaction to the same account, and advances LastInterestDate by days.
 * If calculated interest <= 0, does nothing.
