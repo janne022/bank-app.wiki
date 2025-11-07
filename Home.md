@@ -38,7 +38,6 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 
 ## Pages
 [[Login Page]] <br>
-[[Logout Page]] <br>
 [[Admin Dashboard]] <br>
 [[Client Dashboard]] <br>
 [[Create Accound Page]] <br>
