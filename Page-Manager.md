@@ -1,6 +1,6 @@
 # PageManager.cs
 
-TEXT
+Handles switching between pages, holding a dictionary of pages and holding the current user.
 
 ## Design
 
