@@ -1,0 +1,13 @@
+# LoanPage.cs
+
+Page to let the user take out new loans with their loan accounts. 
+
+## Design
+
+### LoadPage
+
+Sets the main navigation bar for the page, and adds design and a form where the user can input the loan amount they want to loan. Below form a button is created that the user can press to call the `CreateLoanHandler` method. 
+
+### CreateLoanHandler
+
+Converts the input string value from the input form into a `decimal`, and passes all data into `DisburseLoan` method from `LoanManager`, to automatically create a new loan for the users loan account. 
