@@ -6,7 +6,7 @@ Contains a [[Feed|UIComponent: Feed]] which displays all the transactions which 
 
 ### LoadPage
 
-Conatains the same navigation bar as Admin Dashboard. 
+Contains the same navigation bar as Admin Dashboard. 
 
 Gathers all transactions and adds them into [[FeedColumns|UIComponent: FeedColumn]], which are loaded into a [[Feed|UIComponent: Feed]]. This page displays the actual IDs (`guid`) of the transactions along with the sending and receiving accounts.
 
