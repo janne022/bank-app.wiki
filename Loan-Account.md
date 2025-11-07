@@ -14,7 +14,7 @@ Subclass of Account.cs that represents a loan account.
 
 ### Methods
 ### **CanApply (Transaction)**
--Determines whether the specified transaction can be applied.
+* Determines whether the specified transaction can be applied.
 ### Logic:
 * Returns false if the transaction is null or the amount is not positive.
 * Always allows deposits and loan repayments.
