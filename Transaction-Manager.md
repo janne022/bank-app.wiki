@@ -18,4 +18,4 @@ Returns a IReadOnlyList of allTransaction sorted by the timestamp they were crea
 
 ### GetAllTransaction (overloaded)
 
-Returns a `IReadOnlyList` of `allTransaction` sorted by the timestamp they were created, but sorted so that only accounts owned by a specific `User` gets returned to the `List`.
+Returns a `IReadOnlyList` of `allTransaction` sorted by the timestamp they were created, but sorted so that only transactions within accounts owned by a specific `User` gets returned to the `List`.
