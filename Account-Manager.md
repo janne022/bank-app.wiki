@@ -1,6 +1,6 @@
 # AccountManager.cs
 
-Holds all methods necessary to work with the Account class.
+Holds all methods necessary to work with the Account class and subclasses.
 
 ## Design
 
@@ -9,7 +9,7 @@ Holds all methods necessary to work with the Account class.
 `Private Dictionary<>` that uses `Guid` (AccountId) as key and `Account` (object) as value. Used to store all Account objects that have been created, to be able to access them from the methods within this class. 
 
 ### CreateAccount 
-**Parameters:** `Guid` (accountId), `Currency`, `decimal` (balance), `AccountType` <br>
+**Parameters:** `Guid` (accountId), `Currency`, `decimal` (balance), `enum` (AccountType), `string` (label) <br>
 Creates a new instance of the Account.cs class, and stores it inside temporary `newAccount` object variable. Enters a switch case depending on AccountType in input paremeter. This either creates a CheckingAccount, SavingsAccount or LoanAccount. The method adds `newAccount` to the Dictionary<> `_accounts`. 
 
 ### AddAccount
@@ -41,4 +41,12 @@ Declares `TransactionType` enum as `DEPOSIT`. Gets Account from the input accoun
 ### Withdraw
 **Parameters:** `Guid` (accountId), `Transaction` (object), `decimal` (amount) <br>
 Declares `TransactionType` enum as `WITHDRAWAL`. Gets Account from the input accountId. Uses the ApplyTransaction method from Account.cs to deduct funds from the chosen account.
+
+
+### SumOfAmountInSek
+**Parameters:** `string` (ownerId)
+Calculates the total balance of all user accounts converted to SEK.If an account is in a currency other than SEK, its balance is restored to SEK using the current exchange rate before being summed.
+### SumOfAmountInSek
+**Parameters:** `string` (ownerId), `enum`(AccountType)
+The overloaded method calculates the total balance of the selected account type in SEK. If an account is in a currency other than SEK, its balance is restored to SEK using the current exchange rate before being summed.
 
