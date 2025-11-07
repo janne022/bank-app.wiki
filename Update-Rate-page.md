@@ -11,3 +11,5 @@ Contains same navigation bar as in Admin Dashboard. Contains a form where admin 
 ### UpdateRateHandler
 
 Converts the currency and rate strings from the form into an `Enum` and `decimal`. Sends the data into the `UpdateRate` method from _`CurrencyExchange.cs`_, which updates the `Dictionary<>` containing all currency codes and their current rates. When done, returns to Admin Dashboard. 
+
+<img width="1079" height="545" alt="image" src="https://github.com/user-attachments/assets/1eb73bbb-07f7-4c28-9fa7-9c05e038952b" />
