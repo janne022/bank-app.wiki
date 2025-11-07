@@ -14,8 +14,8 @@ Subclass of Account.cs that represents a checking account.
 3. **OwnerId** - identifier of the account owner 
 4. **MontlyFee** - monthly maintenance fee.
 5. **OverdragtLimit** - maximum negative balance allowed.
-6. **Label** - account name.
-7. **AccountType** - indicate what type of account it is.
+6. **AccountType** - indicate what type of account it is.
+7. **Label** - account name.
 
 
 ### Methods
