@@ -13,14 +13,14 @@ Subclass of Account.cs that represents a savings account.
 ###** Constructor**
 - Has nine parameters:
 1. **Currency** - currency of the account.
-2.** Balance** - initial account balance.
+2. **Balance** - initial account balance.
 3. **OwnerId** - identifier of the account owner 
 4. **Interest rate** -  the interest rate applied to the savings account.
 5. **Minimum balance** - the minimum balance required.
 6. **LastInterestDate** - last date when interest was applied.
-7. **AllowWithDrawals** -  value indicating whether withdrawals are allowed for this account.
-8. **Label** - account name.
-9. **AccountType** - indicate what type of account it is.
+7. **AllowWithdrawals** -  value indicating whether withdrawals are allowed for this account.
+8. **AccountType** - indicate what type of account it is.
+9. **Label** - account name.
 ### Methods
 
 ### **CanApply (Transaction)**
