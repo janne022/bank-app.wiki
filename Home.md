@@ -36,17 +36,18 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 [[Inbokables]] <br>
 [[Colour Manager]]
 
-## Pages
+## Onboarding Pages
 [[Login Page]] <br>
 [[Two Factor Page]]
 
-## Admin
+## Admin Pages
 [[Admin Dashboard]] <br>
 [[Create User Page]] <br>
 [[Unlock User Page]] <br>
 [[Transaction Log Page]] <br>
 [[Update Rate Page]] <br>
-## Client
+
+## Client Pages
 [[Client Dashboard]] <br>
 [[Transfer]] <br>
 [[Transaction Page]] <br>
@@ -56,7 +57,3 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 [[Loan Page]] <br>
 [[Loan Confirmation Page]] <br>
 [[Change Info]] <br>
-
-
-
-
