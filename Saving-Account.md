@@ -24,7 +24,7 @@ Subclass of Account.cs that represents a savings account.
 ### Methods
 
 ### **CanApply (Transaction)**
--Determines if a given transaction can be applied to the account.
+* Determines if a given transaction can be applied to the account.
 ### Logic:
 * Returns false if the transaction is null or the amount is not positive.
 * Always allows deposits.
