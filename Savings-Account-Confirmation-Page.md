@@ -5,4 +5,4 @@ Page displayed after successfully creating a savings account.
 
 ### LoadPage
 
-Override method. Builds a 3×3 grid layout displaying a confirmation message, interest rate, and minimum balance. Adds a centered “Continue” button that triggers the page switch to the ClientDashboard.
+Override method. Builds a 3×3 `Grid` layout displaying a confirmation message, interest rate, and minimum balance. Adds a centered “Continue” button that triggers the page switch to the `ClientDashboard`.
