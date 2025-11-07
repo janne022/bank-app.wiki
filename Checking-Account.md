@@ -8,13 +8,15 @@ Subclass of Account.cs that represents a checking account.
 - The maximum allowed negative balance (how far the account can go below zero)..
 ###** Constructor**
 - Has seven parameters:
+
 1. **Currency** - currency of the account.
-2.** Balance** - initial account balance.
+2. **Balance** - initial account balance.
 3. **OwnerId** - identifier of the account owner 
 4. **MontlyFee** - monthly maintenance fee.
 5. **OverdragtLimit** - maximum negative balance allowed.
 6. **Label** - account name.
 7. **AccountType** - indicate what type of account it is.
+
 
 ### Methods
 ### **CanApply (Transaction)**
