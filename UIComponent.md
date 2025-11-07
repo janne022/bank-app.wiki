@@ -5,6 +5,7 @@ See:
 * [[UIComponent: AsciiArt]]
 * [[UIComponent: Button]]
 * [[UIComponent: Feed]]
+* [[UIComponent: FeedColumn]]
 * [[UIComponent: Flexbox]]
 * [[UIComponent: Form]]
 * [[UIComponent: FormItem]]
