@@ -15,6 +15,7 @@ Subclass of Account.cs that represents a checking account.
 5. **OverdragtLimit** - maximum negative balance allowed.
 6. **Label** - account name.
 7. **AccountType** - indicate what type of account it is.
+
 ### Methods
 ### **CanApply (Transaction)**
 - Determines if a given transaction can be applied to the account.
