@@ -5,11 +5,12 @@ Subclass of Account.cs that represents a loan account.
 #### **CreditLimit**
 - Maximum amount that can be borrowed.
 ###** Constructor**
-- Has six parameters:
+- Has five parameters:
 1. **Currency** - currency of the account.
 2. **OwnerId** - identifier of the account owner 
 3. **CreditLimit** - maximum allowed borrowed amount (must be ≥ 0).
-4. **Label** - account name.
+4. **AccountType** - indicate what type of account it is.
+5. **Label** - account name.
 
 ### Methods
 ### **CanApply (Transaction)**
