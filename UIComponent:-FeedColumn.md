@@ -10,4 +10,4 @@ The FeedColumn is formed by being sent a `string[] entries` which contains all t
 It finds its own measurements by calculating its components, ensuring to set its width to the largest possible value between the largest entry in the FeedColumn or its Header.
 
 ### Render
-Given information it receives from its parent [[Feed]], it will scroll and move its focus box accordingly.
+Given information it receives from its parent [[Feed|UIComponent: Feed]], it will scroll and move its focus box accordingly.
