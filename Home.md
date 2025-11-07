@@ -43,7 +43,7 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 ## Admin
 [[Admin Dashboard]] <br>
 [[Create User Page]] <br>
-[[Update User Page]] <br>
+[[Unlock User Page]] <br>
 [[Transaction Log Page]] <br>
 [[Update Rate Page]] <br>
 ## Client
