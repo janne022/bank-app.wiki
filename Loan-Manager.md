@@ -15,3 +15,7 @@ Checks total balance and existing debt of all accounts connected to a `User`. If
 
 ### CreateLoanTransaction
 With a chosen `decimal` amount, create a new transaction and withdraw from the loan account, thus reducing the loan amount. 
+
+
+### CalcculateMonthlyPayment (userId  `string`, months `int`)  decimal
+Calculates a loan’s fixed monthly payment using the amortization formula.
