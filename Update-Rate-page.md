@@ -1,4 +1,4 @@
-# UpdateRates.cs
+# UpdateRatePage.cs
 
 Contains a form that lets the admin user update the current conversion rate for a chosen currency. 
 
