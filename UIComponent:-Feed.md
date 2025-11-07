@@ -1,5 +1,5 @@
 # Feed
-The Field class is a [[UIComponent]] which displays a two-dimensional field of data in the form of multiple [[FeedColumn]]s. The list of [[FeedColumn]]s is saved within the object.
+The Field class is a [[UIComponent]] which displays a two-dimensional field of data in the form of multiple [[FeedColumn]|UIComponent: FeedColumn]s. The list of [[FeedColumn]]s is saved within the object.
 
 ## Design
 
