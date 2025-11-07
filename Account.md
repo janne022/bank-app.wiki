@@ -26,8 +26,10 @@ Abstract parent class of SavingAccount.cs, CheckingAccount.cs, and LoanAccount.c
 
 ### Methods
 ### **Apply Transaction(Transaction, amount)**
-- A method that adds or subtracts balance in accounts local currency, while also saving all transactions made into a List. 
+### Logic:
+* A method that adds or subtracts balance in accounts local currency, while also saving all transactions made into a List. 
 ### **CanApply (Transaction)**
-- An abstract method that each subclass must override with its own implementation.
+### Logic:
+* An abstract method that each subclass must override with its own implementation.
 
 
