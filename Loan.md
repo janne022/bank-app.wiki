@@ -6,7 +6,7 @@ Includes properties and constructor to create a new loan, as well as methods to 
 
 ### Properties
 * **`Guid` LoanId:** Unique Id for the loan object
-* **`Guid` UserId:** Unique Id for the user that owns the loan
+* **`string` UserId:** Unique Id for the user that owns the loan
 * **`decimal` Principal:** The original borrowed amount 
 * **`decimal` OutstandingPrincipal:** Amount left to be paid 
 * **`decimal` AccruedInterest:** Total amount of interest paid 
@@ -14,7 +14,7 @@ Includes properties and constructor to create a new loan, as well as methods to 
 * **`DateTime` LastAccrualDate:** Last time interest was applied
 
 ### Constructor
-Creates a Loan object using `Guid` userId, `decimal` principal, `decimal` annualRate and `DateTime` startdate. Other properties data will be automatically set. 
+Creates a Loan object using `string` userId, `decimal` principal, `decimal` annualRate and `DateTime` startdate. Other properties data will be automatically set. 
 
 ### CalculateInterest
 Calculates how much interest has accumulated over a given number of days. 
