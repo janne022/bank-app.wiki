@@ -38,17 +38,20 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 
 ## Pages
 [[Login Page]] <br>
+
+## Admin
 [[Admin Dashboard]] <br>
+[[Create User Page]] <br>
+[[Transaction Log Page]] <br>
+[[Update Rate Page]] <br>
+## Client
 [[Client Dashboard]] <br>
-[[Create Accound Page]] <br>
+[[Create Account Page]] <br>
 [[Checking Account Confirmation Page]] <br>
 [[Savings Account Confirmation Page]] <br>
 [[Loan Page]] <br>
 [[Loan Confirmation Page]] <br>
-[[Create User Page]] <br>
 [[Transaction Page]] <br>
-[[Transaction Log Page]] <br>
-[[Update Rate Page]] <br>
 [[Two Factor Page]]
 
 
