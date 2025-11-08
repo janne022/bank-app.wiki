@@ -31,11 +31,20 @@ Class holding logic for the user classes Client.cs, Admin.cs and their objects.
 - if the user exists in the User list AND gets authorized by Authorization(), the user object will be returned.
 - if any of the above mentioned fails, returns null.
 
+#### TwoFactorAuth()
+- if the code provided as argument matches the correct twofactorcode, method returns true.
+- if not, returns false.
+
+#### GenerateAuthCode()
+- Generates a random int.
+- Sends this code to the clients email provided through the email property.
+- returns the generated code in string format.
+
 #### UnlockAccount()
 - Let's an admin unlock a locked user account.
 
 #### Logout()
-- Upon invoke, logs out the user and returns them to the home page.
+- Obsolete method that is not used in the final product.
 
 #### ChangeUserInfo()
 - Changes specific property of a user object, such as email, legal name, password etc...
