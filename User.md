@@ -35,12 +35,19 @@ Abstract parent class of Client.cs and Admin.cs.
 #### CurrentAccountStatus
 - Enum AccountStatus, in order to know whether the account is locked or unlocked.
 
+#### TwoFactorEnabled
+- bool to be able to turn on and off whether a user object should use two factor authentication when logging in.
+
+#### _twoFactorCode
+- string? manual property to store the code necessary to login with two factor authenticator.
+
 ### Constructor
-- Has five string parameters
+- Has five string parameters and one bool paremeter.
 - Checks whether the inputted ID is unique or not, fails if not.
 - Creates password Hash and stores it instead of raw password phrase.
 - Sets email, number and legal name.
 - Always sets accountstatus as Unlocked initially.
+- default value for twofactor authenticator bool is false.
 
 ### Private Setters
 - Contains separate private setters for all properties.
