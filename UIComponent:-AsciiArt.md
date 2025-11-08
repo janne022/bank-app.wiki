@@ -1,1 +1,1 @@
-Let's you load and print an ascii text file.
+Let's you load and print ASCII art. You can choose to print either via a string or load the ASCII text file.
