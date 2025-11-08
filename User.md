@@ -12,6 +12,9 @@ Abstract parent class of Client.cs and Admin.cs.
 - Regex for validation of emails.
 - Makes sure email follows the normal conventions of email formats. You have to have an @ and some form of ending i.e. .com, .se...
 
+#### _twoFactorCode
+- string? field to store the code necessary to login with two factor authenticator.
+
 ### Properties
 
 #### UserId
@@ -37,9 +40,6 @@ Abstract parent class of Client.cs and Admin.cs.
 
 #### TwoFactorEnabled
 - bool to be able to turn on and off whether a user object should use two factor authentication when logging in.
-
-#### _twoFactorCode
-- string? manual property to store the code necessary to login with two factor authenticator.
 
 ### Constructor
 - Has five string parameters and one bool paremeter.
