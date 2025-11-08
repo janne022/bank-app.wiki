@@ -57,3 +57,7 @@ Welcome to the bank app wiki, please check out the sections below to learn more 
 [[Loan Page]] <br>
 [[Loan Confirmation Page]] <br>
 [[Change Info]] <br>
+
+***
+
+**[[UML Diagram|Unified-Modeling-Language-Model]]**
