@@ -1,1 +1,2 @@
-An item inside a [[UIComponent: Navbar]].
+# NavbarItem
+An item inside a [[UIComponent: Navbar]]. Contains the name of the page that should be displayed inside the navbar and the PageType. On pressed it will use PageManager to switch to that page.
