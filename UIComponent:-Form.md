@@ -1,1 +1,4 @@
-A form that the user can go up and down in a list of options using arrow keys. They can also select an option using Enter. Every item inside form contains a [[UIComponent: FormItem]]
+# Form
+A form that the user can go up and down in a list of options using arrow keys. They can also select an option using Enter. Every item inside form contains a [[UIComponent: FormItem]].
+
+A form takes in multiple formitems which are all selected to be values that all have to be submitted to a method as parameters. The Action specified is determined by the Button component that has to be entered inside the constructor. A form can also display an error text, it does this by default if not all values are filled. However this value can also be set outside of the form to specify custom error messages.
