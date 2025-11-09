@@ -1,1 +1,1 @@
-An item inside a [[UIComponent: Form]]
+An item inside a [[UIComponent: Form]]. This simply takes in a UIComponent and has a bool to check if it is a form value. It mostly just does whatever the child component needs and holds values for the Form.
