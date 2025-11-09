@@ -1,1 +1,2 @@
-Takes on UIComponent and allows a border around the component. Always places its component in the middle.
+# Panel
+Takes a UIComponent and allows a border around the component. Always places its component in the middle. You can choose from multiple borders and height and width can be set, otherwise it will become as big as the parent element or as the console window.
